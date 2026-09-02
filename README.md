@@ -1,4 +1,4 @@
-# Multimodal RAG
+﻿# Multimodal RAG
 
 **True multimodal RAG — text, images, tables, charts, all in one index.**
 
@@ -405,7 +405,7 @@ python examples/financial_filings_10k.py
 
 ```bash
 # Clone and install dev dependencies
-git clone https://github.com/m-shamim09/multimodal-rag-system
+git clone https://github.com/taha-codes09/multimodal-rag-system
 cd multimodal-RAG-system
 pip install -e ".[dev]"
 
